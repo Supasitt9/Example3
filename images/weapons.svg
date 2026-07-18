@@ -1,0 +1,23 @@
+<svg width="800" height="600" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title>อาวุธ PUBG</title>
+  <desc>ภาพประกอบประเภทอาวุธ PUBG เช่น ปืนจู่โจม ปืนสไนเปอร์ และอุปกรณ์เสริม</desc>
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#141b2f" />
+      <stop offset="100%" stop-color="#0d111f" />
+    </linearGradient>
+    <linearGradient id="gun" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9ba6c8" />
+      <stop offset="100%" stop-color="#485d8d" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" rx="40" ry="40" fill="url(#bg2)" />
+  <rect x="80" y="60" width="640" height="420" rx="28" fill="#1e2440" opacity="0.95" />
+  <path d="M160 340 H450 L520 280 H610 L655 260 H720" stroke="url(#gun)" stroke-width="36" stroke-linecap="round" fill="none" />
+  <path d="M220 260 H420 V300 H220 Z" fill="#2d3452" />
+  <path d="M470 320 H560 V340 H470 Z" fill="#4f5e84" />
+  <circle cx="440" cy="220" r="40" fill="#ffcd3c" opacity="0.9" />
+  <circle cx="360" cy="430" r="44" fill="#5f8fff" opacity="0.7" />
+  <path d="M180 180 L260 180 L245 110 L205 110 Z" fill="#2d3b60" />
+  <text x="400" y="520" font-family="Segoe UI, Arial, sans-serif" font-size="40" fill="#ffffff" text-anchor="middle">Weapons Guide</text>
+</svg>

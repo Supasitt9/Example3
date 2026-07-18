@@ -1,0 +1,25 @@
+<svg width="800" height="600" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title>ระบบเกม PUBG</title>
+  <desc>ภาพประกอบระบบเกม PUBG มีแผนที่, ยานพาหนะ และการรบ</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1d2545" />
+      <stop offset="100%" stop-color="#161821" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff8a00" />
+      <stop offset="100%" stop-color="#ffcd3c" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" rx="40" ry="40" fill="url(#bg)" />
+  <rect x="80" y="100" width="640" height="340" rx="28" fill="#222a45" opacity="0.95" />
+  <path d="M120 420 Q150 340 200 360 T280 380 Q320 300 380 320 T460 340 Q520 260 620 300" fill="none" stroke="url(#accent)" stroke-width="22" stroke-linecap="round" />
+  <circle cx="230" cy="250" r="50" fill="#5578ff" opacity="0.7" />
+  <circle cx="370" cy="210" r="36" fill="#ff5d5d" opacity="0.9" />
+  <circle cx="520" cy="280" r="30" fill="#5fffc2" opacity="0.9" />
+  <rect x="140" y="140" width="120" height="90" rx="18" fill="#1f2b4d" />
+  <rect x="160" y="180" width="80" height="28" rx="14" fill="#ffcd3c" />
+  <rect x="560" y="430" width="140" height="60" rx="16" fill="#303b5b" />
+  <path d="M600 430 L640 410 L700 460 L660 470 Z" fill="#ff8a00" />
+  <text x="420" y="520" font-family="Segoe UI, Arial, sans-serif" font-size="42" fill="#ffffff" text-anchor="middle">PUBG System</text>
+</svg>
